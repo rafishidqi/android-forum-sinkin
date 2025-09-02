@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#1a202c"
+    android:fitsSystemWindows="true"
+    tools:context=".RegisterActivity">
+
+    <!-- Judul Aplikasi - Mirip dengan "SinkIn" di web -->
+    <TextView
+        android:id="@+id/tvAppTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SinkIn"
+        android:textSize="48sp"
+        android:textColor="#3b82f6"
+        android:textStyle="bold"
+        android:layout_marginBottom="48dp"
+        android:fontFamily="sans-serif-medium" />
+
+    <EditText
+        android:id="@+id/etUsername"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Username"
+        android:inputType="text"
+        android:padding="14dp"
+        android:background="@drawable/rounded_edittext_bg"
+        android:textColor="#ffffff"
+        android:textColorHint="#a0aec0"
+        android:layout_marginBottom="16dp"
+        android:drawableStart="@drawable/ic_user"
+        android:drawablePadding="12dp" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:padding="14dp"
+        android:background="@drawable/rounded_edittext_bg"
+        android:textColor="#ffffff"
+        android:textColorHint="#a0aec0"
+        android:layout_marginBottom="16dp"
+        android:drawableStart="@drawable/ic_email"
+        android:drawablePadding="12dp" />
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:padding="14dp"
+        android:background="@drawable/rounded_edittext_bg"
+        android:textColor="#ffffff"
+        android:textColorHint="#a0aec0"
+        android:layout_marginBottom="16dp"
+        android:drawableStart="@drawable/ic_lock"
+        android:drawablePadding="12dp" />
+
+    <EditText
+        android:id="@+id/etPasswordConfirmation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Konfirmasi Password"
+        android:inputType="textPassword"
+        android:padding="14dp"
+        android:background="@drawable/rounded_edittext_bg"
+        android:textColor="#ffffff"
+        android:textColorHint="#a0aec0"
+        android:layout_marginBottom="32dp"
+        android:drawableStart="@drawable/ic_lock"
+        android:drawablePadding="12dp" />
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Register"
+        android:backgroundTint="#3b82f6"
+        android:textColor="#ffffff"
+        android:padding="14dp"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:elevation="4dp"
+        android:translationZ="4dp"
+        android:stateListAnimator="@null"
+        app:cornerRadius="8dp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Teks "Already have an account? Login" -->
+    <TextView
+        android:id="@+id/tvLoginPrompt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sudah punya akun? Login"
+        android:textColor="#a0aec0"
+        android:textSize="14sp"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="8dp"
+        android:background="?attr/selectableItemBackgroundBorderless" />
+
+</LinearLayout>

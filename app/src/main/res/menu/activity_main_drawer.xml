@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:id="@+id/nav_group_categories" android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_add_category"
+            android:icon="@drawable/ic_add_outline"
+            android:title="Tambah Kategori Baru" />
+        <item
+            android:id="@+id/nav_manage_categories"
+            android:icon="@drawable/ic_settings"
+            android:title="Kelola Kategori" />
+
+        <!-- DIUBAH: Ini adalah bagian KRITIS -->
+        <!-- Item ini sekarang memiliki tag <menu> di dalamnya -->
+        <item
+            android:id="@+id/nav_followed_categories_header"
+            android:title="Kategori yang Diikuti"
+            android:checkable="false"
+            android:visible="false"> <!-- Default visible="false", akan diubah oleh kode Kotlin -->
+            <menu>
+                <!-- Kategori yang diikuti akan DITAMBAHKAN SECARA DINAMIS di sini oleh MainActivity.kt -->
+                <!-- Anda bisa meninggalkan ini kosong atau menambahkan item placeholder jika diperlukan -->
+            </menu>
+        </item>
+    </group>
+
+    <group android:id="@+id/nav_group_other" android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/ic_logout"
+            android:title="Logout" />
+    </group>
+
+</menu>

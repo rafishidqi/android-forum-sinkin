@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Using 12% opacity (1F in hex) of your purple_gradient_end color (#9333ea) -->
+    <item android:color="#ffffff"/>
+</selector>

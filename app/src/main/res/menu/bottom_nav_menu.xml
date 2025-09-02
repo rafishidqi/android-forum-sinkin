@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home_selector"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_search"
+        android:icon="@drawable/ic_search_selector"
+        android:title="Search" />
+    <item
+        android:id="@+id/nav_create"
+        android:icon="@drawable/ic_add_selector"
+        android:title="Buat" />
+    <item
+        android:id="@+id/nav_categories"
+        android:icon="@drawable/ic_category_selector"
+        android:title="Kategori" />
+    <item
+        android:id="@+id/nav_saved"
+        android:icon="@drawable/ic_bookmark_selector"
+        android:title="Bookmark" />
+</menu>

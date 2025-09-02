@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1a202c"
+    tools:context=".fragments.CreatePostFragment">
+
+    <!-- Top Bar: Ikon X dan Judul Fragment, Tombol Post/Update -->
+    <LinearLayout
+        android:id="@+id/topBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Ikon X (Tutup) -->
+        <ImageView
+            android:id="@+id/ivClose"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_close"
+            app:tint="#a0aec0"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Tutup" />
+
+        <!-- Judul Fragment "Buat Postingan" / "Edit Postingan" -->
+        <TextView
+            android:id="@+id/tvCreatePostTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Buat Postingan"
+            android:textColor="#ffffff"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center_horizontal" />
+
+        <!-- Tombol Post/Update -->
+        <Button
+            android:id="@+id/btnPostOrUpdate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Post"
+            android:textColor="#ffffff"
+            android:backgroundTint="#3b82f6"
+            android:minHeight="0dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            app:cornerRadius="8dp" />
+    </LinearLayout>
+
+    <!-- ScrollView untuk konten utama -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:padding="16dp"
+        app:layout_constraintTop_toBottomOf="@id/topBarLayout"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Dropdown Kategori -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pilih Kategori"
+                android:textColor="#a0aec0"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <Spinner
+                android:id="@+id/spinnerCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rounded_spinner_bg"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:minHeight="48dp" />
+
+            <!-- Judul Postingan -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Judul Postingan"
+                android:textColor="#a0aec0"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/etPostTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Masukkan judul..."
+                android:textColorHint="#718096"
+                android:textColor="#ffffff"
+                android:background="@drawable/rounded_edittext_bg"
+                android:padding="12dp"
+                android:maxLines="2"
+                android:minHeight="48dp"
+                android:inputType="textCapSentences"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Ikon Gambar (untuk menambahkan gambar) -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gambar (Opsional)"
+                android:textColor="#a0aec0"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <ImageView
+                    android:id="@+id/ivAddImage"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/ic_image_add"
+                    app:tint="#3b82f6"
+                    android:background="@drawable/rounded_icon_bg"
+                    android:padding="8dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:contentDescription="Tambah Gambar" />
+
+                <!-- DIKEMBALIKAN: EditText untuk URL gambar -->
+                <EditText
+                    android:id="@+id/etPostImage"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:hint="Atau masukkan URL gambar..."
+                    android:textColorHint="#718096"
+                    android:textColor="#ffffff"
+                    android:background="@drawable/rounded_edittext_bg"
+                    android:padding="12dp"
+                    android:minHeight="48dp"
+                    android:inputType="textUri" />
+            </LinearLayout>
+
+            <!-- Pratinjau Gambar yang Dipilih -->
+            <ImageView
+                android:id="@+id/ivSelectedImagePreview"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="fitCenter"
+                android:background="@drawable/rounded_edittext_bg"
+                android:padding="8dp"
+                android:visibility="gone"
+                android:layout_marginBottom="8dp"
+                android:contentDescription="Pratinjau Gambar Terpilih" />
+
+            <!-- Info Gambar Terpilih dan Tombol Hapus -->
+            <LinearLayout
+                android:id="@+id/llImagePreviewInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:visibility="gone"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:id="@+id/tvSelectedImageName"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="nama_gambar.jpg"
+                    android:textColor="#cbd5e0"
+                    android:textSize="14sp"
+                    android:maxLines="1"
+                    android:ellipsize="start"
+                    android:layout_marginEnd="8dp" />
+
+                <ImageView
+                    android:id="@+id/ivClearImage"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_close"
+                    app:tint="#ef4444"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Hapus Gambar" />
+            </LinearLayout>
+
+            <!-- Body Text (Konten) -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Konten Postingan"
+                android:textColor="#a0aec0"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/etPostContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Tulis konten postingan Anda di sini..."
+                android:textColorHint="#718096"
+                android:textColor="#ffffff"
+                android:background="@drawable/rounded_edittext_bg"
+                android:padding="12dp"
+                android:gravity="top"
+                android:minLines="8"
+                android:inputType="textMultiLine"
+                android:layout_marginBottom="16dp" />
+
+            <ProgressBar
+                android:id="@+id/progressBarCreatePost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:visibility="gone" />
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

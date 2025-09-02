@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue_gradient_start">#3b82f6</color>
+    <color name="purple_gradient_end">#9333ea</color>
+    <color name="placeholder">#a0aec0</color>
+    <color name="dark_background">#1a202c</color>
+    <color name="card_background">#2d3748</color>
+    <color name="hint_text">#a0aec0</color>
+    <color name="text_white">#ffffff</color>
+    <color name="stroke_color">#4a5568</color>
+    <color name="red_delete_color">#F44336</color>
+    <color name="gray_button_tint">#4a5568</color>
+    <color name="gray_text_color">#a0aec0</color>
+    <color name="blue_button_tint">#3b82f6</color>
+    <color name="bottom_nav_active_indicator_color">#1F9333ea</color>
+    <color name="upvote_color">#3b82f6</color> <!-- Biru untuk upvote -->
+    <color name="downvote_color">#F44336</color> <!-- Merah untuk downvote -->
+    <color name="save_color">#FFC107</color> <!-- Kuning/Oranye untuk saved -->
+    <color name="bottom_nav_item_color_inactive">#a0aec0</color> <!-- Warna abu-abu untuk ikon tidak aktif -->
+</resources>

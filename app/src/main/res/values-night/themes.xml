@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema utama aplikasi Anda -->
+    <style name="Base.Theme.ForumSinkin" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Mengaktifkan aplikasi untuk menggambar di belakang system bars -->
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <!-- Mengatur Status Bar menjadi transparan -->
+        <item name="android:statusBarColor">@color/card_background</item>
+        <!-- Opsional: Mengatur warna ikon Status Bar agar terlihat jelas di latar belakang gelap -->
+        <!-- Jika ikon Status Bar (waktu, baterai, dll) tidak terlihat, coba uncomment baris ini -->
+        <!-- <item name="android:windowLightStatusBar" tools:targetApi="m">false</item> -->
+    </style>
+
+    <!-- Tema untuk Splash Screen (jika masih diperlukan terpisah) -->
+    <style name="Theme.App.SplashScreen" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Jika Anda memiliki tema turunan seperti ini, pastikan juga mewarisi properti Status Bar -->
+    <style name="Theme.ForumSinkin" parent="Base.Theme.ForumSinkin" />
+
+    <style name="ShapeAppearanceOverlay.App.CornerSize50Percent" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

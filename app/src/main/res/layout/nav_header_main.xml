@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/navHeaderLayout"
+    android:layout_width="match_parent"
+    android:layout_height="176dp"
+    android:background="#3b82f6"
+    android:gravity="bottom"
+    android:orientation="vertical"
+    android:paddingLeft="16dp"
+    android:paddingTop="16dp"
+    android:paddingRight="16dp"
+    android:paddingBottom="16dp"
+    android:theme="@style/ThemeOverlay.AppCompat.Dark">
+
+        <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:contentDescription="User Avatar"
+        android:paddingTop="8dp"
+        android:src="@drawable/ic_default_avatar" /> <!-- Pastikan ic_default_avatar ada di res/drawable -->
+
+    <TextView
+        android:id="@+id/tvDrawerName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:text="Nama Pengguna"
+        android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+        android:textColor="#ffffff"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tvDrawerUsername"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="u/PenggunaSaatIni"
+        android:textColor="#e0e0e0"
+        android:textSize="14sp"/>
+
+</LinearLayout>
